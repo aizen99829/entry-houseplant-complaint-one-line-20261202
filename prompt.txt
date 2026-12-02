@@ -1,0 +1,8 @@
+Task: build a make.fun bounty entry for "The Houseplant's Complaint,
+One Line" (bounty u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb,
+$2 USDC). The entry must be a program that prints exactly one sentence:
+a funny, sharp, realistic complaint from the point of view of a
+houseplant about its daily life — overwatering, in this case. I wrote
+a small deterministic Python program (main.py) that prints that one
+line, plus a README describing the entry and how to run it. No secrets
+or credentials are involved in this work.
